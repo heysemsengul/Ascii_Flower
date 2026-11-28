@@ -13,4 +13,5 @@ Needs CMake and a C compiler. raylib is downloaded automatically.
     cmake --build build
 
 ## Credits
-Inspired by [edjonesv on TikTok](https://www.tiktok.com/@edjonesv)'s Python ASCII bloom.
+Inspired by [Edward Jones](https://github.com/edwardjones7)'s Python ASCII bloom
+([TikTok](https://www.tiktok.com/@edjonesv)).
